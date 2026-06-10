@@ -41,7 +41,6 @@
 *.o
 *.ko
 *.obj
-*.elf
 
 # Linker output
 *.ilk
@@ -703,3 +702,4 @@ FodyWeavers.xsd
 # JetBrains Rider
 *.sln.iml
 
+!my_test.elf
